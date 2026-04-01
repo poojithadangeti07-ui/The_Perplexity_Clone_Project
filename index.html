@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>perplexity - Ask anything</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">perplexity</h1>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <!-- Context Holder -->
+                <div id="context-badge" class="context-badge hidden">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span id="filename-display">filename.pdf</span>
+                    <button id="clear-context" class="clear-btn">&times;</button>
+                </div>
+
+                <!-- Chat History Container -->
+                <div id="chat-history" class="chat-history"></div>
+
+                <div class="search-container">
+                    <input type="file" id="file-input" class="hidden" accept="application/pdf">
+                    <textarea id="search-input" placeholder="Ask anything..." rows="1" autofocus></textarea>
+                    
+                    <div class="search-toolbar">
+                        <div class="toolbar-left">
+                            <button class="icon-btn plus-btn" title="Upload PDF"><i class="fa-solid fa-plus"></i></button>
+                            <div class="chip">
+                                <i class="fa-solid fa-desktop"></i>
+                                <span>Computer</span>
+                                <i class="fa-solid fa-plus tiny"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="toolbar-right">
+                            <div class="model-selector">
+                                <span>Model</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <button class="icon-btn mic-btn"><i class="fa-solid fa-microphone"></i></button>
+                            <button class="submit-btn" id="submit-btn">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 4V20M12 4L6 10M12 4L18 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="suggestions-card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-desktop"></i>
+                        <span>Try Computer</span>
+                    </div>
+                    
+                    <div class="chip-row">
+                        <div class="suggestion-chip active">
+                            <i class="fa-solid fa-list-check"></i>
+                            <span>Organise my life</span>
+                        </div>
+                        <div class="suggestion-chip">
+                            <i class="fa-solid fa-eye"></i>
+                            <span>Monitor the situation</span>
+                        </div>
+                        <div class="suggestion-chip">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <span>Help me learn</span>
+                        </div>
+                        <div class="suggestion-chip">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Create a prototype</span>
+                        </div>
+                    </div>
+
+                    <ul class="suggestion-list">
+                        <li>Set up a weekly review system every Sunday</li>
+                        <li>Triage my inbox and draft responses</li>
+                        <li>Create a budget tracker from my spending</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
